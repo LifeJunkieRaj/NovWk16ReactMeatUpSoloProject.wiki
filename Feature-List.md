@@ -35,7 +35,7 @@
 * Snippets of code the developer is proud of
 
 ## 7. Bonus - Intrauser Messages
-* Users can message each other
+* Users can message each other (web sockets)
 
 ## 8. Bonus - Pictures in Comments
 * Users can post pics under events they've attended in the comment section
