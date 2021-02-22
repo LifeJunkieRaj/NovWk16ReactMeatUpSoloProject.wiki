@@ -126,18 +126,30 @@ Schema for PoistresQL using Sequelize ORM
 
 - SequeliZe belongsToMany Categories association
 
-`Categories`
+`EventCuisines`
 -------------------------------------------------------------------------------------------------------------
 
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | id           | serial    | not null, primary key |
-| userId       | integer   | not null, foreign key |
-| meatId       | integer   | not null, foreign key |
 | cuisineId    | integer   | not null, foreign key |
+| eventId      | integer   | not null, foreign key |
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize hasMany Meats assocation
-- Sequelize hasMany Cuisine association
+- Sequelize hasMany Cuisines association
+- Sequelize hasMany Events association
+
+`EventMeats`
+-------------------------------------------------------------------------------------------------------------
+
+| Column Name  | Data Type | Details               |
+|--------------|-----------|-----------------------|
+| id           | serial    | not null, primary key |
+| meatId       | integer   | not null, foreign key |
+| eventId      | integer   | not null, foreign key |
+| createdAt    | DATE      | not null, defaultValue|
+| updatedAt    | DATE      | not null, defaultValue|
+
+- Sequelize hasMany Meats association
 - Sequelize hasMany Events association
