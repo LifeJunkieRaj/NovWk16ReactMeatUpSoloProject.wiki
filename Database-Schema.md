@@ -1,4 +1,4 @@
-# [Meatup Schema]
+# [Meatup Schema](https://dbdiagram.io/d/6033d4b6fcdcb6230b20f5c3)
 
 Schema for PoistresQL using Sequelize ORM
 
