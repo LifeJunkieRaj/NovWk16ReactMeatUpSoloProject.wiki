@@ -14,7 +14,7 @@ Schema for PoistresQL using Sequelize ORM
 | passwordHash | string    | not null, binary      |
 | profileImage | string    |                       |
 | locationName | string    | not null              |
-| phoneNumber  | NUMERIC   | unique                |
+| phoneNumber  | decimal   | unique                |
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
@@ -63,8 +63,8 @@ Schema for PoistresQL using Sequelize ORM
 | eventDetails | string    | not null              |
 | eventImage   | string    | not null              |
 | location     | string    | not null              |
-| price        | NUMERIC   | not null              |
-| dateAndTime  | timestamp | not null              |
+| price        | decimal   | not null              |
+| dateAndTime  | date      | not null              |
 | eventImage   | string    |                       |
 | phoneNumber  | NUMERIC   | unique                |
 | createdAt    | DATE      | not null, defaultValue|
