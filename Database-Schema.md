@@ -70,8 +70,7 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize belongsToMany Categories association
-- Sequelize belongsToOne Group association
+- Sequelize belongsToOne Groups association
 
 `Attendees`
 -------------------------------------------------------------------------------------------------------------
@@ -112,7 +111,7 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize belongsToMany  association 
+- Sequelize hasMany eventMeats association 
 
 `Cuisine`
 -------------------------------------------------------------------------------------------------------------
@@ -124,7 +123,7 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- SequeliZe belongsToMany Categories association
+- SequeliZe hasMany eventCuisines association
 
 `EventCuisines`
 -------------------------------------------------------------------------------------------------------------
@@ -137,8 +136,8 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize hasMany Cuisines association
-- Sequelize hasMany Events association
+- Sequelize belongsToMany Cuisines association
+- Sequelize belongsToMany Events association
 
 `EventMeats`
 -------------------------------------------------------------------------------------------------------------
@@ -151,5 +150,5 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize hasMany Meats association
-- Sequelize hasMany Events association
+- Sequelize belongsToMany Meats association
+- Sequelize belongsToMany Events association
