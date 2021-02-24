@@ -112,7 +112,7 @@ Schema for PoistresQL using Sequelize ORM
 | createdAt    | DATE      | not null, defaultValue|
 | updatedAt    | DATE      | not null, defaultValue|
 
-- Sequelize belongsToMany Categories association 
+- Sequelize belongsToMany  association 
 
 `Cuisine`
 -------------------------------------------------------------------------------------------------------------
